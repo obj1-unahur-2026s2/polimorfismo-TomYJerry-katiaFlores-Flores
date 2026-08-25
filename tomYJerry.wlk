@@ -3,6 +3,7 @@ object tom {
 
     //mensajes
     method velocidadMaxima() = 5 + energia / 10
+    method estaFeliz() = energia > 50
 
     // comportamientos
     method correr(metros) {
@@ -14,10 +15,11 @@ object tom {
       
     }
     method cazar(distancia, raton) {
-      if ( energia > self.correr(distancia)) {
-            self.comer(raton)
-           
-      }
+        
+        if (  energia - distancia / 2 <  energia){
+            self.correr(distancia)
+            self.comer(raton)     
+        }
 
     }
 }
@@ -45,3 +47,4 @@ object perez {
         edad = edad + 1
     }
 }
+
