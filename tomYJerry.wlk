@@ -2,6 +2,7 @@ object tom {
     var energia = 50
 
     //mensajes
+    method energia() = energia
     method velocidadMaxima() = 5 + energia / 10
     method estaFeliz() = energia > 50
 
@@ -16,7 +17,7 @@ object tom {
     }
     method cazar(distancia, raton) {
         
-        if (  energia - distancia / 2 <  energia){
+        if ( distancia / 2 <  energia){
             self.correr(distancia)
             self.comer(raton)     
         }
